@@ -1,0 +1,22 @@
+/*
+ * EpixReader RTL Styles
+ * Add your custom Right-to-Left (RTL) overrides here.
+ */
+
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Example: Fix custom margins and paddings for RTL */
+.dash-header-left {
+    margin-right: 0;
+    margin-left: auto;
+}
+
+.settings-col-left {
+    padding-right: 0;
+    padding-left: 20px;
+}
+
+/* Add more overrides below as needed... */
